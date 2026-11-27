@@ -32,7 +32,7 @@ function setLatency(optimized) {
   document.getElementById('meme-bar').style.width = `${(optimized ? 127 : 244) / 687 * 100}%`;
   document.getElementById('speedup').textContent = optimized ? '4.0×' : '2.8×';
   document.getElementById('latency-note').textContent = optimized
-    ? 'Both methods use torch.compile and DiT velocity caching. Fixed bar scale: 0–687 ms.'
+    ? 'Both methods use torch.compile and DiT velocity caching.'
     : 'Both methods measured without the additional inference optimizations.';
 }
 document.getElementById('latency-standard').addEventListener('click', () => setLatency(false));

@@ -19,7 +19,7 @@ GitHub Pages serves the root of `main`.
 
 ## Source of results
 Numerical results follow the supplied manuscript (Tables 1–6 and Section 4.4).
-RMBench shows selected baselines; RoboMME and component ablations reproduce the paper tables.
+RMBench, RoboMME, and component ablations reproduce all rows of the paper tables.
 The latency toggle compares the same optimization setting for both methods.
 Recordings are illustrative cases, not throughput measurements.
 
