@@ -2,8 +2,6 @@
 
 Project page: https://thu-wangmx.github.io/MemE-WAM/
 
-Model and training code: https://github.com/Thu-WangMX/MemE-WAM-Memory-Efficient-World-Action-Models-
-
 Static HTML/CSS/JavaScript. No build, external fonts, trackers, or dependencies.
 Run `python -m http.server 8080` in this directory to preview.
 GitHub Pages serves the root of `main`.
