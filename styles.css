@@ -9,3 +9,5 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 .authors a,.authors a:hover{text-decoration:none}
+
+.score{display:inline-block;padding:1px 5px;border-radius:3px;color:#182822}.rank-1{background:#cce8c8;font-weight:750}.rank-2{background:#e5dcf5}.rank-3{background:#f7dfc4}.score-legend{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:0 24px 18px;font-size:.875rem;color:#53645d}.ours>td{background:#fff;font-weight:550}.real-figure{margin-bottom:30px}
