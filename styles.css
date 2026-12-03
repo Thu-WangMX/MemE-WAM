@@ -13,3 +13,5 @@
 .score{display:inline-block;padding:1px 5px;border-radius:3px;color:#182822}.rank-1{background:#cce8c8;font-weight:750}.rank-2{background:#e5dcf5}.rank-3{background:#f7dfc4}.score-legend{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:0 24px 18px;font-size:.875rem;color:#53645d}.ours>td{background:#fff;font-weight:550}.real-figure{margin-bottom:30px}
 
 .figure-one{display:grid;grid-template-columns:1fr 1.12fr;gap:60px;align-items:center;padding-bottom:20px}.figure-one-copy p:not(.eyebrow){color:var(--muted);font-size:1.075rem}.figure-one-copy strong{color:var(--ink)}.figure-one .paper-figure{margin:0}.figure-one img{height:auto;display:block}.figure-one a{display:block}.figure-one a:focus-visible{outline:3px solid var(--purple);outline-offset:-3px}@media(max-width:760px){.figure-one{grid-template-columns:1fr;gap:24px}.figure-one .paper-figure{max-width:560px;width:100%;justify-self:center}}
+
+.hero-actions .coming-soon{opacity:.6;cursor:default;pointer-events:none}
